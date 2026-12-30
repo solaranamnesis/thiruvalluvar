@@ -1,4 +1,4 @@
 # திருக்குறள் (Tirukkuṟaḷ).
 
 [Tamil - Plain Text](full-text-tamil.md)  
-Tamil - PDF | Gentium Plus | Custom01 | Custom02 | Custom03 | Custom04  
+[Tamil - PDF](https://cdn.solaranamnesis.com/Thiruvalluvar/tirukkural-parimelazhagar/thiruvalluvar-tirukkural-parimelazhagar-2013-full-text-tamil.pdf) | [Gentium Plus](https://cdn.solaranamnesis.com/Thiruvalluvar/tirukkural-parimelazhagar/thiruvalluvar-tirukkural-parimelazhagar-2013-full-text-tamil-gentiumplus.pdf) | [Custom01](https://cdn.solaranamnesis.com/Thiruvalluvar/tirukkural-parimelazhagar/thiruvalluvar-tirukkural-parimelazhagar-2013-full-text-tamil-custom01.pdf) | [Custom02](https://cdn.solaranamnesis.com/Thiruvalluvar/tirukkural-parimelazhagar/thiruvalluvar-tirukkural-parimelazhagar-2013-full-text-tamil-custom02.pdf) | [Custom03](https://cdn.solaranamnesis.com/Thiruvalluvar/tirukkural-parimelazhagar/thiruvalluvar-tirukkural-parimelazhagar-2013-full-text-tamil-custom03.pdf) | [Custom04](https://cdn.solaranamnesis.com/Thiruvalluvar/tirukkural-parimelazhagar/thiruvalluvar-tirukkural-parimelazhagar-2013-full-text-tamil-custom04.pdf)  
